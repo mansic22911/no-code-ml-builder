@@ -1,0 +1,158 @@
+{
+    "title": "Generated App",
+    "inputs": [
+        {
+            "type": "number",
+            "label": "age"
+        },
+        {
+            "type": "select",
+            "options": [
+                "Local-gov",
+                "Private",
+                "Self-emp-not-inc",
+                "State-gov",
+                "Self-emp-inc",
+                "?",
+                "Federal-gov",
+                "Without-pay",
+                "Never-worked"
+            ],
+            "label": "workclass"
+        },
+        {
+            "type": "number",
+            "label": "fnlwgt"
+        },
+        {
+            "type": "select",
+            "options": [
+                "Assoc-acdm",
+                "Some-college",
+                "Prof-school",
+                "HS-grad",
+                "Masters",
+                "Doctorate",
+                "Bachelors",
+                "Assoc-voc",
+                "9th",
+                "10th",
+                "7th-8th",
+                "11th",
+                "5th-6th",
+                "1st-4th",
+                "12th",
+                "Preschool"
+            ],
+            "label": "education"
+        },
+        {
+            "type": "select",
+            "options": [
+                12,
+                10,
+                15,
+                9,
+                14,
+                16,
+                13,
+                11,
+                5,
+                6,
+                4,
+                7,
+                3,
+                2,
+                8,
+                1
+            ],
+            "label": "educational-num"
+        },
+        {
+            "type": "select",
+            "options": [
+                "Married-civ-spouse",
+                "Never-married",
+                "Divorced",
+                "Separated",
+                "Married-AF-spouse",
+                "Widowed",
+                "Married-spouse-absent"
+            ],
+            "label": "marital-status"
+        },
+        {
+            "type": "select",
+            "options": [
+                "Protective-serv",
+                "Machine-op-inspct",
+                "Prof-specialty",
+                "Exec-managerial",
+                "Tech-support",
+                "Craft-repair",
+                "Sales",
+                "Other-service",
+                "?",
+                "Transport-moving",
+                "Adm-clerical",
+                "Handlers-cleaners",
+                "Farming-fishing",
+                "Priv-house-serv",
+                "Armed-Forces"
+            ],
+            "label": "occupation"
+        },
+        {
+            "type": "select",
+            "options": [
+                "Husband",
+                "Wife",
+                "Not-in-family",
+                "Unmarried",
+                "Own-child",
+                "Other-relative"
+            ],
+            "label": "relationship"
+        },
+        {
+            "type": "select",
+            "options": [
+                "White",
+                "Black",
+                "Asian-Pac-Islander",
+                "Other",
+                "Amer-Indian-Eskimo"
+            ],
+            "label": "race"
+        },
+        {
+            "type": "select",
+            "options": [
+                "Male",
+                "Female"
+            ],
+            "label": "gender"
+        },
+        {
+            "type": "number",
+            "label": "capital-gain"
+        },
+        {
+            "type": "number",
+            "label": "capital-loss"
+        },
+        {
+            "type": "number",
+            "label": "hours-per-week"
+        },
+        {
+            "type": "text",
+            "label": "native-country"
+        }
+    ],
+    "buttons": [
+        {
+            "label": "Submit"
+        }
+    ]
+}
